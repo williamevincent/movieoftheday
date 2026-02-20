@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Movie of the Day",
+    "slug": "movie",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.movieoftheday.movieoftheday"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "93b8a0c2-d46e-41ca-a7a0-f10a2d91b8ef"
+      }
+    }
+  }
+}
